@@ -12,4 +12,4 @@
 
 ## 从一张图标到五档 Android 资源
 
-查看[同话间品牌图标的实际生成结果](examples/README.md)，下载资源并核对尺寸和 SHA-256 摘要。[品牌官网](https://tonghuajian.dianweilian.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=pilot_v1)
+查看[同话间品牌图标的实际生成结果](examples/README.md)，下载资源并核对尺寸和 SHA-256 摘要。[品牌官网](https://tonghuajian.tonghuajian.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=pilot_v1)
