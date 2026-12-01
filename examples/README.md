@@ -16,4 +16,4 @@
 
 这次实测覆盖 Android 图标生成环节。安装包签名、终端展示、消息服务和 iOS 品牌配置需分别验收。采购方可用同一张自有素材提出试点需求，并在约定的设备上核对最终图标。
 
-[完整试点验收单](../pilot.md) · [同话间产品页](https://tonghuajian.tonghuajian.workers.dev/?utm_source=github&utm_medium=product_sample&utm_campaign=pilot_v1)
+[完整试点验收单](../pilot.md) · [同话间产品页](https://privateim.tonghuajian.workers.dev/?utm_source=github&utm_medium=product_sample&utm_campaign=pilot_v1)
