@@ -7,6 +7,7 @@
 - [下载可编辑的发布版本](https://github.com/nio-coder/tonghuajian/releases)
 - [Telegram @codepixe1](https://t.me/codepixe1)
 - [同话间是什么：常见问题](https://privateim.tonghuajian.workers.dev/faq.html)
+- [English: private IM for overseas deployment](https://privateim.tonghuajian.workers.dev/en/)
 - [提交公开的试点评估需求](https://github.com/nio-coder/tonghuajian/issues/new?template=pilot.yml)
 
 同话间面向希望评估自有品牌通讯应用的团队。产品工程涵盖 Android、iOS 和 Web。本仓库由同话间维护，提供公开的选型资料。
