@@ -12,7 +12,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          base=https://tonghuajian.dianweilian.workers.dev
+          base=https://privateim.tonghuajian.workers.dev
           check() {
             url="$1"
             expected="$2"
@@ -21,7 +21,9 @@ jobs:
             test "$code" = 200
             grep -Fqi "$expected" /tmp/response
           }
-          check "$base/" '同话间'
+          check "$base/" 'rel="canonical" href="https://privateim.tonghuajian.workers.dev/"'
+          check "$base/faq.html" 'https://privateim.tonghuajian.workers.dev/faq.html'
+          check "$base/en/" 'Tonghuajian'
           check "$base/selection.html" '采购前的五个问题'
           check "$base/pilot.html" '跨端试点验收单'
           check "$base/pilot.md" '本次记录'
